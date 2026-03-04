@@ -311,7 +311,7 @@ jobs:
       # https://github.com/docker/build-push-action
       - name: Build and push Docker image
         id: build-and-push
-        uses: docker/build-push-action@64c9b141502b80dbbd71e008a0130ad330f480f8 # v6.18.0
+        uses: docker/build-push-action@9a57217389f1c89cb7c6bf96972f839d187aaf5b # v6.18.0
         with:
           context: .
           file: ./Dockerfile
